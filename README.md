@@ -10,15 +10,36 @@ pip install -e .
 
 ## Usage
 
+### General
+
 ```bash
-# Display help
 openml --help
-
-# Display version
 openml --version
-
-# Show version information
 openml version
+```
+
+### Flows
+
+```bash
+openml flows list --tag sklearn --size 10
+openml flows info 12345
+openml flows search "random forest" --verbose
+```
+
+### Datasets
+
+```bash
+openml datasets list --status active --size 5
+openml datasets info 61
+openml datasets search iris
+```
+
+### Tasks
+
+```bash
+openml tasks list --task-type 1 --size 10
+openml tasks info 12345
+openml tasks search "classification"
 ```
 
 ## Development
@@ -26,7 +47,6 @@ openml version
 ### Setup
 
 ```bash
-# Install with development dependencies
 pip install -e ".[dev]"
 ```
 
